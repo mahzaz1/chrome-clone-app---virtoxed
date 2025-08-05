@@ -1,0 +1,351 @@
+:root {
+  --chrome-background: #e9e9e9;
+  --chrome-border-color: #d1d1d1;
+  --chrome-tab-bg-inactive: #e9e9e9;
+  --chrome-tab-bg-active: #ffffff;
+  --chrome-tab-border: #d1d1d1;
+  --chrome-tab-text: #5f6368;
+  --chrome-address-bar-bg: #f1f3f4;
+  --chrome-address-bar-border: #dadce0;
+  --chrome-icon-color: #5f6368;
+  --chrome-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  --chrome-top-bar-height: 48px;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.main-content {
+  flex-grow: 1;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.placeholder {
+  font-size: 24px;
+  color: #ccc;
+  font-weight: bold;
+}
+
+.address-bar-container {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  background-color: var(--chrome-address-bar-bg);
+  border: 1px solid var(--chrome-address-bar-border);
+  border-radius: 20px;
+  height: 34px;
+  padding: 0 10px;
+  gap: 8px;
+}
+
+.address-bar-input {
+  flex-grow: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  color: var(--chrome-tab-text);
+  font-size: 14px;
+}
+
+.address-bar-input::placeholder {
+  color: #80868b;
+}
+
+.address-bar-icons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.address-bar-icon {
+  font-size: 20px;
+  color: var(--chrome-icon-color);
+  cursor: pointer;
+}
+
+.browser-window-container {
+  position: relative;
+  width: 90vw;
+  max-width: 1200px;
+  height: 80vh;
+  min-height: 500px;
+  background-color: var(--chrome-tab-bg-active);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.window-header {
+  height: 32px;
+  background-color: var(--chrome-background);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 8px;
+}
+
+.window-controls {
+  display: flex;
+  position: absolute;
+  gap: 20px;
+  top: 20px;
+  right: 20px;
+  bottom: 0;
+}
+
+.control-button {
+  border-radius: 50%;
+  text-align: center;
+  font-size: 15px;
+  line-height: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.main-content {
+  flex-grow: 1;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: auto; /* In case content overflows */
+  padding: 20px;
+}
+
+.placeholder {
+  font-size: 24px;
+  color: #ccc;
+  font-weight: bold;
+  text-align: center;
+}
+
+.google-page-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding-top: 50px; /* Adjust as needed to match image */
+}
+
+.google-logo {
+  width: 272px; /* Original Google logo width */
+  height: 92px; /* Original Google logo height */
+  object-fit: contain;
+}
+
+.search-bar-container {
+  display: flex;
+  align-items: center;
+  width: 1200px;
+  max-width: 580px; /* Standard Google search bar width */
+  border: 1px solid #dadce0;
+  border-radius: 24px;
+  padding: 10px 15px;
+  box-shadow: 0 1px 6px rgba(32,33,36,.28);
+  transition: box-shadow 0.3s ease;
+}
+
+.search-bar-container:hover {
+  box-shadow: 0 1px 6px rgba(32,33,36,.28), 0 2px 10px rgba(32,33,36,.08);
+}
+
+.search-icon {
+  color: #9aa0a6;
+  font-size: 20px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.search-input {
+  flex-grow: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #000;
+}
+
+.search-input::placeholder {
+  color: #80868b;
+}
+
+.ai-mode {
+  background-color: #f0f0f0;
+  border-radius: 12px;
+  padding: 4px 8px;
+  font-size: 12px;
+  color: #5f6368;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.quick-links {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.quick-link-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.quick-link-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  color: #5f6368;
+  font-weight: bold;
+}
+
+.quick-link-item span {
+  font-size: 12px;
+  color: #5f6368;
+}
+
+.customize-chrome {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #1a73e8;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.customize-icon {
+  font-size: 16px;
+}
+
+.tab-section {
+  display: flex;
+  width: 100%;
+  gap: 1px;
+  flex-grow: 1;
+  min-height: 38px;
+  padding-left: 10px;
+}
+
+.tab {
+   position: relative;
+  background-color: var(--chrome-tab-bg-inactive);
+  /* border: 1px solid var(--chrome-tab-border); */
+  border-bottom: none;
+  border-radius: 8px 8px 0 0;
+  min-width: 200px;
+  border-radius: 20px 20px 0px 0px;
+  padding: 8px 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  position: relative;
+  transition: all 0.2s ease-in-out;
+}
+
+.tab:not(.active-tab):hover {
+  background-color: #f1f1f1;
+}
+.single-tab{
+  position: relative;
+}
+
+.single-tab:before{
+  position: absolute;
+  border-top-right-radius: 100px;
+  content: " ";
+  left: -6px;
+  background-color: #fff;
+  bottom: 0px;
+  width:15px;
+  height: 10px;
+  z-index: 100;
+}
+
+.tab-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--chrome-tab-text);
+  font-size: 13px;
+}
+
+.active-tab {
+  background-color: var(--chrome-tab-bg-active);
+  z-index: 1;
+  top: 1px;
+  border-bottom: 1px solid var(--chrome-tab-bg-active);
+}
+.single-tab{
+  display: flex;
+  align-items: center;
+  color: rgba(0, 0, 0, 0.2);
+}
+.chrome-top-bar {
+  background-color: var(--chrome-background);
+  border-bottom: 1px solid var(--chrome-border-color);
+  padding-top: 8px;
+  flex-shrink: 0;
+}
+
+.top-bar-icons-row {
+    background-color: #fff;
+  display: flex;
+  align-items: center;
+  height: var(--chrome-top-bar-height);
+  padding: 0 10px;
+  gap: 12px;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.utility-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon {
+  color: var(--chrome-icon-color);
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px;
+}
+.icon.refresh-icon{
+    font-size: 25px;
+}
+
+.icon:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+  border-radius: 50%;
+}
